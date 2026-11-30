@@ -1,15 +1,23 @@
-# Day-02: Employee analysis
+# Day 02 – Employee Data Analysis
 
-**Practice topics:** Sorting, filtering, formatting and Excel tables.
+## Skills Practiced
+- Data formatting
+- Sorting and filtering
+- Conditional formatting
+- Excel tables
+- Employee data analysis
 
-## What I practised
-<!-- Add your own explanation after completing the workbook. -->
+## Functions Used
+- SUM()
+- AVERAGE()
+- COUNT()
+- COUNTIF()
+- COUNTIFS()
+- MAX()
+- MIN()
 
-## Formulas or techniques used
-<!-- Add examples from your work. -->
+## Learning Outcome
+Learned how to organize, filter, format and analyze employee data using Microsoft Excel.
 
-## Findings
-<!-- Record actual results or observations. -->
-
-## What I need to revise
-<!-- Add any difficulties or follow-up tasks. -->
+## Business Application
+Employee salary analysis, department-wise analysis and performance monitoring.

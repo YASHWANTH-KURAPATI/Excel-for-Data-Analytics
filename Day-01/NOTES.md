@@ -1,15 +1,35 @@
-# Day-01: Excel fundamentals
+# Day-01: Excel Fundamentals
 
-**Practice topics:** SUM, AVERAGE, MIN, MAX, COUNT and cell references.
+## What I Practised
+- Understanding Excel rows, columns and cells.
+- Basic spreadsheet formatting.
+- Calculating total and average marks.
+- Finding maximum and minimum values.
+- Understanding relative and absolute cell references.
 
-## What I practised
-<!-- Add your own explanation after completing the workbook. -->
+## Formulas or Techniques Used
 
-## Formulas or techniques used
-<!-- Add examples from your work. -->
+| Function | Purpose |
+|---|---|
+| SUM() | Calculate total values |
+| AVERAGE() | Calculate average values |
+| MAX() | Find the highest value |
+| MIN() | Find the lowest value |
+| COUNT() | Count numerical values |
+| $ | Create absolute cell references |
 
 ## Findings
-<!-- Record actual results or observations. -->
+- Excel formulas simplify calculations and reduce manual work.
+- Absolute cell references help maintain fixed values while copying formulas.
+- Excel can be used to analyze student performance efficiently.
 
-## What I need to revise
-<!-- Add any difficulties or follow-up tasks. -->
+## What I Need to Revise
+- Relative and absolute cell references.
+- Combining multiple Excel functions.
+- Formula shortcuts.
+
+## Tools Used
+Microsoft Excel
+
+## Learning Outcome
+Developed a foundation in Excel for Data Analytics through hands-on practice with student performance data.

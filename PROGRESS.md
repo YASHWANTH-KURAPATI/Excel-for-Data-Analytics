@@ -2,8 +2,8 @@
 
 Mark a task complete only after finishing the workbook and recording your findings.
 
-- [ ] Day-01 — Excel fundamentals
-- [ ] Day-02 — Employee analysis
+- [x] Day-01 — Excel fundamentals
+- [x] Day-02 — Employee analysis
 - [ ] Day-03 — Lookup functions
 - [ ] Day-04 — Conditional logic
 - [ ] Day-05 — Data cleaning

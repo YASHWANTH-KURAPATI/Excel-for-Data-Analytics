@@ -1,6 +1,6 @@
-# Day-03: Lookup functions
+# Day-03: Logical and conditional functions
 
-**Practice topics:** VLOOKUP and revenue calculations.
+**Practice topics:** Logical and conditional functions.
 
 ## What I practised
 <!-- Add your own explanation after completing the workbook. -->

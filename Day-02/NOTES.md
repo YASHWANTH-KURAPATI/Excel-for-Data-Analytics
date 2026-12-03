@@ -21,3 +21,4 @@ Learned how to organize, filter, format and analyze employee data using Microsof
 
 ## Business Application
 Employee salary analysis, department-wise analysis and performance monitoring.
+**Day 2 Status:** Completed ✅

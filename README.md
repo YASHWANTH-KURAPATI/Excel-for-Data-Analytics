@@ -28,4 +28,4 @@ The practice materials use fictional or synthetic data and AI-assisted exercise 
 
 ## Tools
 
-Microsoft Excel, Git, GitHub.
+Microsoft Excel, Git, GitHub....

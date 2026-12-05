@@ -26,6 +26,6 @@ See [PROGRESS.md](PROGRESS.md) for the learning checklist.
 
 The practice materials use fictional or synthetic data and AI-assisted exercise templates. Completed formulas, analysis and reflections should represent my own learning.
 
-## Tools
+## Tools For Excel
 
 Microsoft Excel, Git, GitHub....
